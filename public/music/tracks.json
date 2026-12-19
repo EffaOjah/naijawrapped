@@ -1,0 +1,21 @@
+{
+  "_comment": "Optional local music overrides. Drop royalty-free audio files (.mp3, .m4a, .ogg, .wav) into public/music/ and set their URLs here (e.g. \"/music/quiz.mp3\"). Leave null to use the built-in vibrant Afrobeats/Amapiano synth track for that scene or slide.",
+  "scenes": {
+    "home": null,
+    "quiz": null,
+    "result": null,
+    "rel": null
+  },
+  "slides": {
+    "intro": "/music/Jogodo.mp3",
+    "score": "/music/Gratitude.mp3",
+    "personality": "/music/GTA.mp3",
+    "areas": "/music/Back-Outside.mp3",
+    "roast": "/music/Na-me.mp3",
+    "snapshots": "/music/Oh-no.mp3",
+    "receipts": "/music/IKEBE-3000.mp3",
+    "forecast": "/music/SLICK.mp3",
+    "politics": "/music/Forgiveness.mp3",
+    "finale": "/music/Worship.mp3"
+  }
+}
