@@ -17,3 +17,8 @@ window.NW_API_BASE = "https://naija-wrapped-api.onrender.com";
 1. Push this repository to GitHub.
 2. Import the repository in **Vercel** — `vercel.json` automatically deploys `public/` with security headers and caching.
 3. Make sure your Render backend has `FRONTEND_URL` set to your `https://your-app.vercel.app` URL.
+
+## Site stats page
+
+The private dashboard is available at /stats.html. It reads ADMIN_STATS_TOKEN protected analytics from the backend; set that environment variable on the backend service and enter its value on the dashboard.
+
